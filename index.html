@@ -5,6 +5,26 @@
   .brand img{width:160px;max-width:100%;height:auto}
 }
 .guest-photo{width:100%;max-width:506px;height:auto;margin-top:16px;border-radius:4px}
+  .panel{
+  transition:transform 0.3s ease,
+             background-color 0.3s ease,
+             box-shadow 0.3s ease,
+             border-color 0.3s ease;
+}
+
+@media(hover:hover){
+  .panel:hover{
+    transform:translateY(-6px);
+    background-color:#E6DDF2;
+    box-shadow:0 10px 24px rgba(41,38,51,0.13);
+    border-top-color:#79638F;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .panel{transition:none}
+  .panel:hover{transform:none}
+}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="DanceWith" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>DANCEWITH</span></a><a class="btn" href="#registration">線上說明會報名</a></div></header>
 <main id="top"><div class="hero"><div class="wrap"><p class="eyebrow">DANCEWITH 2027 / PROFESSIONAL TRAINING</p><h1>年度師資及<br>演出團隊培訓</h1><p class="tag">From Movement to Profession</p><p>用舞蹈啟發舞台，以專業引領未來</p><p>舞蹈不只是肢體的律動，更是一門值得深耕與投入的專業。</p><p>2027 年，DanceWith 推出為期六個月的完整培訓體系，從實力鍛鍊、風格編排到課堂實戰，帶你跨越從「愛跳舞」到「成為專業教師與演出者」的核心門檻。</p><p>邀請渴望站在舞台、站上講台的你，與我們一起開啟專業舞者的職涯新頁！</p><p><strong>線上說明會<br>
